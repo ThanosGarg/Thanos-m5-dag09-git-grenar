@@ -48,14 +48,21 @@ Röda dagar: stängt
 Fråga: Vad betyder `<<<<<<< HEAD`, `=======` och `>>>>>>> grennamn`?
 
 Hur löste du den, och varför blev det så?
+Vad är skillnaden mellan `git restore`, `git revert` och `git reset`? Vilken är säkrast när ändringen redan är pushad?
+git restore återställer ändringar i en fil som jag inte har committat.
+git revert skapar en ny commit som upphäver en tidigare commit.
+git reset kan flytta grenen bakåt till en tidigare commit.
+Om ändringen redan är pushad är git revert säkrast eftersom historiken bevaras.
 
 ## 4. Ångra
+En .env-fil kan innehålla lösenord och API-nycklar. Därför ska den ligga lokalt och ignoreras av Git.
 
-Vad är skillnaden mellan `git restore`, `git revert` och `git reset`? Vilken är säkrast när ändringen redan är pushad?
+
 
 ## 5. Pull request
 
 Länk till din pull request (på ditt eget repo):
+https://github.com/ThanosGarg/Thanos-m5-dag09-git-grenar/pull/1
 
 ## 6. Reflektion
 
